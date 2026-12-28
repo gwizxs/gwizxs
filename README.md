@@ -1,6 +1,4 @@
 
-<h3 align="left">A Frontend developer in Moscow<h3/>
-
 ![](https://github-readme-stats.vercel.app/api?username=gwizxs&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=gwizxs&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=gwizxs&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
