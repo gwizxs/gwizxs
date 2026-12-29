@@ -1,8 +1,26 @@
+# Hey, I'm gwizxs 👋
 
-![](https://github-readme-stats.vercel.app/api?username=gwizxs&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=gwizxs&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=gwizxs&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+**Frontend developer · Open-source contributor**
+
+I build interfaces with TypeScript and React, and contribute to projects across the open-source ecosystem.
+
+`TypeScript` · `React` · `JavaScript` · `SCSS`
 
 ---
-[![](https://visitcount.itsvg.in/api?id=gwizxs&icon=0&color=0)](https://visitcount.itsvg.in)
 
+### ✦ Personal project
+
+[**inclu**](https://github.com/gwizxs/inclu) — my TypeScript frontend project.
+
+### ↗ Selected open-source contributions
+
+| Project | Focus |
+| :--- | :--- |
+| [MobX](https://github.com/mobxjs/mobx) | State management |
+| [Z3](https://github.com/Z3Prover/z3) | Theorem proving |
+| [reactuse](https://github.com/siberiacancode/reactuse) | React hooks |
+| [MAX UI](https://github.com/max-messenger/max-ui) | UI components |
+
+---
+
+[VK](https://vk.com/gwizxs) · [Explore my repositories](https://github.com/gwizxs?tab=repositories)
